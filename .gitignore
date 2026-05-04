@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+
+# Python
+*.pyc
+__pycache__/
+
+# 2D map (not published)
+index_2d.html
+data/graph_2d.json
+
+# Raw Juggl export (local workflow only)
+data/juggl_export.json
+
+# Intermediate build artifact (data is embedded in index.html)
+data/graph_3d.json
+
+# Internal docs
+docs/
+
+# Internal tooling
+.superpowers/
